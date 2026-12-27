@@ -1,0 +1,58 @@
+{
+  "apps": [
+    {
+      "id": "com.slamj.klar",
+      "name": "Klar",
+      "repo": "SlamJ/to-do-app",
+      "about": "To-dos that show only what counts now",
+      "version": "1.0.4",
+      "date": "2026-12-27",
+      "notes": "Plan things for an exact day and time:\n\n- Just write it: \"return the rental tomorrow at 10\" gets its day and time by itself. You see what Klar understood before you add it. In English.\n- Pick a day and time: a new button when you add something.\n- Calendar: Coming up now shows a month, with a dot on the days that have something. Tap a day to see it or to add to it.\n- Heads-up: a task with a time can warn you from 10 minutes up to a day before. Tap Heads-up after adding it, or open the task.\n- Getting there: set how long you travel, and Klar reminds you when you have to leave."
+    },
+    {
+      "id": "com.slamj.stadig",
+      "name": "Stadig",
+      "repo": "SlamJ/workout-app",
+      "about": "Strength, balance, yoga and walking",
+      "version": "1.0.9",
+      "date": "2026-12-27",
+      "notes": "Works with large text. Better pictures for the chair test, hip circles and marching."
+    },
+    {
+      "id": "com.slamj.lull",
+      "name": "Stilla",
+      "repo": "SlamJ/ambient-app",
+      "about": "Sounds and music to sleep, read or work to",
+      "version": "1.0.5",
+      "date": "2026-12-25",
+      "notes": "**Much easier on the battery.** With the screen off, Stilla now makes a few seconds of sound at once and then lets the processor sleep. In tests on an emulated phone it needed about a third of the processor time, and woke the processor 5 to 7 times less often.\n\n**The same sound quality.** Still 48 kHz, in full precision. Nothing was left out or made simpler to save power.\n\nThe bedside clock and the timers also do less work while they are on the screen."
+    },
+    {
+      "id": "com.slamj.library",
+      "name": "Out of Ten",
+      "repo": "SlamJ/movie-and-book-app",
+      "about": "Movies, shows, books and albums, rated",
+      "version": "1.0.17",
+      "date": "2026-12-25",
+      "notes": "Barcode scanner, and easier choosing.\n\n- Scan the barcode of a book, album or disc: tap plus, then the button at the top right. The first time, Google Play services may have to download its scanner. European DVDs and Blu-rays are often not known; search for the title then.\n- Search the saved lists, narrow them down by length and genre, and sort them. Pick for me chooses from what is left.\n- One tap on +1 counts an episode.\n- Undo after deleting a title, an entry or a note, and after you stop reading or watching.\n\nThe scanner belongs to Google and only gives the app the number. The app has no access to the camera."
+    },
+    {
+      "id": "com.slamj.samswedish",
+      "name": "sam-swedish-app",
+      "repo": "SlamJ/sam-swedish-app",
+      "about": "Learn Swedish, offline",
+      "version": "1.0.10",
+      "date": "2026-12-24",
+      "notes": "The app can now look for updates on GitHub. It is off until you turn it on in the settings, and it asks before downloading and again before installing.\n\nInstall this one by hand over the old app. Don't uninstall first: that deletes your progress."
+    },
+    {
+      "id": "com.slamj.puzzleden",
+      "name": "Puzzle Den",
+      "repo": "SlamJ/puzzle-game",
+      "about": "Offline puzzles and a forest that grows",
+      "version": "1.0.9",
+      "date": "2026-12-24",
+      "notes": "**Easier on your battery, and faster**\n- The scenery rests when nothing is happening, and right away with battery saver on. A touch wakes the forest again.\n- Puzzles are made ahead of time, so the hard ones open without a wait.\n- Music and sound use less power, and nothing runs while the game is hidden.\n\n**Puzzles**\n- **Panes**: from level 23, windows combine two or three kinds of rule.\n- **Streams**: frozen pieces from level 21, and a second, warm spring from level 26.\n\n**Your forest**\n- Seasons: snow, blossom, floating seeds and falling leaves follow the calendar.\n- Two plants each season that you can only plant then. This winter: holly and a candlelit fir.\n\nYour progress stays. A half-finished Panes or Streams puzzle on a later level may start over."
+    }
+  ]
+}
