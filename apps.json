@@ -5,9 +5,9 @@
       "name": "Klar",
       "repo": "SlamJ/to-do-app",
       "about": "To-dos that show only what counts now",
-      "version": "1.0.4",
-      "date": "2026-12-27",
-      "notes": "Plan things for an exact day and time:\n\n- Just write it: \"return the rental tomorrow at 10\" gets its day and time by itself. You see what Klar understood before you add it. In English.\n- Pick a day and time: a new button when you add something.\n- Calendar: Coming up now shows a month, with a dot on the days that have something. Tap a day to see it or to add to it.\n- Heads-up: a task with a time can warn you from 10 minutes up to a day before. Tap Heads-up after adding it, or open the task.\n- Getting there: set how long you travel, and Klar reminds you when you have to leave."
+      "version": "1.0.8",
+      "date": "2026-12-29",
+      "notes": "Plants: with the plant app Spira, what your plants need now shows up as tasks. Ticking one off here ticks it in Spira too. A watering task has a \"Soil still wet\" button.\n\nAlso safer backups: choosing an existing backup file on an empty app now offers to restore it instead of writing over it."
     },
     {
       "id": "com.slamj.stadig",
@@ -23,9 +23,9 @@
       "name": "Stilla",
       "repo": "SlamJ/ambient-app",
       "about": "Sounds and music to sleep, read or work to",
-      "version": "1.0.5",
-      "date": "2026-12-25",
-      "notes": "**Much easier on the battery.** With the screen off, Stilla now makes a few seconds of sound at once and then lets the processor sleep. In tests on an emulated phone it needed about a third of the processor time, and woke the processor 5 to 7 times less often.\n\n**The same sound quality.** Still 48 kHz, in full precision. Nothing was left out or made simpler to save power.\n\nThe bedside clock and the timers also do less work while they are on the screen."
+      "version": "1.0.15",
+      "date": "2026-12-29",
+      "notes": "**Dub echoes is back, rebuilt.** A steady round kick, a deeper bass riff, short chords that snap shut into long echoes, soft hats and now and then a rimshot. It starts at 110 BPM; a tempo you saved yourself is kept.\n\n**Engine room is its own sound.** A deep, steady rumble like a big ship at rest, under Far away, or in the ready mix Night shift. Use headphones or a good speaker: much of it is too low for a phone speaker."
     },
     {
       "id": "com.slamj.library",
@@ -62,6 +62,15 @@
       "version": "1.0.1",
       "date": "2026-12-27",
       "notes": "The first version: all my apps in one place.\n\n- Finds the apps on the phone by itself, new ones too. Tap one to open it.\n- Shows the version and what is new, and says when an update is out.\n- Lists the apps that aren't on this phone."
+    },
+    {
+      "id": "com.slamj.spira",
+      "name": "Spira",
+      "repo": "SlamJ/plant-app",
+      "about": "Looks after your indoor plants",
+      "version": "1.0.3",
+      "date": "2026-12-29",
+      "notes": "The first version of Spira, to look after your indoor plants.\n\n- Your plants, each with a photo, a spot and a history.\n- Watering times that learn from how the soil is, with feeding and your own to-dos.\n- Something wrong? Tap what you see, and get the likely reasons and what to do.\n- A light meter, and a note on what is poisonous to pets and children.\n- Reminders in Klar 1.0.8 or newer. Tick a task off in either app.\n- A backup file with your photos."
     }
   ]
 }
