@@ -68,9 +68,9 @@
       "name": "Spira",
       "repo": "SlamJ/plant-app",
       "about": "Looks after your indoor plants",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "date": "2026-12-29",
-      "notes": "The first version of Spira, to look after your indoor plants.\n\n- Your plants, each with a photo, a spot and a history.\n- Watering times that learn from how the soil is, with feeding and your own to-dos.\n- Something wrong? Tap what you see, and get the likely reasons and what to do.\n- A light meter, and a note on what is poisonous to pets and children.\n- Reminders in Klar 1.0.8 or newer. Tick a task off in either app.\n- A backup file with your photos."
+      "notes": "150 more kinds of plant, 194 in all, each with watering, light and a poison warning.\n\nPoison warnings follow the ASPCA's lists for cats and dogs. Where a plant isn't on them, the app says not to count on it being safe."
     }
   ]
 }
